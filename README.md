@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sriracha&size=32&duration=4500&color=61D9FA&center=true&width=650&lines=Abroo+Jalil;Technical+Lead+%2F+Lead+Software+Engineer;AI%2FML+Practice+%40+Folio3;Building+multi-agent+%26+RAG+systems" alt="Abroo Jalil — Technical Lead, AI/ML Practice"></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sriracha&size=32&duration=4500&color=61D9FA&center=true&width=650&lines=Abroo+Jalil;Technical+Lead+%2F+Lead+Software+Engineer;AI%2FML+Practice+%40+Folio3;Building+multi-agent+%26+RAG+systems" alt="Abroo Jalil - Technical Lead, AI/ML Practice"></a>
 </div>
 
 ![](https://komarev.com/ghpvc/?username=abroojalil&color=yellow&style=flat-square)
