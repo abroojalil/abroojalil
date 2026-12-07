@@ -23,7 +23,7 @@ I lead GenAI delivery end to end — from architecture through production — sh
 
 - Multi-agent conversational systems (supervisor patterns, tool-using agents)
 - Production RAG on Azure (retrieval, grounding, evaluation)
-- Computer vision and speech pipelines used in real workflows
+- Speech pipelines used in real workflows, and computer vision proofs of concept
 - Cloud-native APIs and services that keep GenAI reliable in production
 
 ### Featured work
@@ -33,8 +33,8 @@ I lead GenAI delivery end to end — from architecture through production — sh
 | [Portfolio site](https://abroojalil.github.io/abroo-portfolio/) | Projects, experience, and contact |
 | [abroo-portfolio](https://github.com/abroojalil/abroo-portfolio) | Source for the portfolio site |
 | Supervisor-pattern conversational AI | Multi-agent orchestration for guided conversations |
-| AI recommendation platform (RAG) | Retrieval-augmented generation pipelines |
-| Solar defect detection | Computer vision with YOLOv5 |
+| AI recommendation & moderation platform (RAG) | Retrieval-augmented generation pipelines |
+| Solar defect detection (POC) | Experimental computer vision with YOLOv5 |
 | Whisper summarization | Speech-to-text + summarization |
 | Multimodal generation | Combined language and image generation |
 | Azure Content Safety | Content moderation on Azure |
