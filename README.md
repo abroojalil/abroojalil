@@ -14,7 +14,6 @@ I lead GenAI delivery end to end — from architecture through production — sh
 | --- | --- |
 | Experience | **8+ years** software engineering |
 | Leadership | **5 engineers** led on GenAI delivery |
-| Computer vision | **~45%** less manual inspection (YOLOv5) |
 | Speech pipelines | **+40%** throughput (STT + summarization) |
 
 ---
